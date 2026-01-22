@@ -1,0 +1,49 @@
+body {
+    min-height: 100vh;
+    background-image: url("Pic/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.logo{
+    height: 50px;
+    width: 50px;
+}
+
+.square-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;   
+    aspect-ratio: 1 / 1;
+    color: white;
+    border-radius: 20px;
+    width: 100%;
+    font-size: 2rem;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    background-image: url("Pic/red2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-image 0.3s ease;
+}
+
+.square-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+    background-image: url("Pic/red.png");
+    color: white;
+}
+
+
+h1 {
+    color: white;
+}
+
+p {
+    color: white;
+    font-style: italic;
+}

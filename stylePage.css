@@ -1,0 +1,24 @@
+body {
+    min-height: 100vh;
+    background-image: url("Pic/pagebg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.content-box {
+    display: inline-block;
+    background-color: rgba(0,0,0,0.5);
+    color: white;
+    border-radius: 20px;
+    font-size: 1rem;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    color: white;
+}
